@@ -1,0 +1,38 @@
+% Приложение А: листинги модулей тракта точности
+\section*{Приложение А. Листинги модулей тракта точности}
+\addcontentsline{toc}{section}{Приложение А. Листинги модулей тракта точности}
+\renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+В приложении приведены исходные тексты модулей пакета
+\texttt{hand\_control\_x}, реализующих описанные в главе~3 методы:
+адаптивный фильтр 1-Euro, предиктор курсора с критически
+демпфированным фильтром второго порядка и стабилизацию кликов с
+откатом курсора.
+
+\lstinputlisting[
+  language=Python,
+  caption={Модуль \texttt{filter.py}: фильтры 1-Euro и сглаживатель с мёртвой зоной},
+  label={lst:filter},
+  basicstyle=\ttfamily\scriptsize,
+  aboveskip=0.5em,
+  belowskip=0.5em
+]{listings/filter.py}
+
+\lstinputlisting[
+  language=Python,
+  caption={Модуль \texttt{cursor\_engine.py}: предиктор, глобальное сопоставление рук, валидация ориентиров},
+  label={lst:predictor},
+  basicstyle=\ttfamily\scriptsize,
+  aboveskip=0.5em,
+  belowskip=0.5em
+]{listings/cursor_engine.py}
+
+\lstinputlisting[
+  language=Python,
+  caption={Фрагмент \texttt{gesture\_engine.py}: откат курсора при клике и щипок с гистерезисом},
+  label={lst:rewind},
+  basicstyle=\ttfamily\scriptsize,
+  aboveskip=0.5em,
+  belowskip=0.5em
+]{listings/gesture_rewind.py}

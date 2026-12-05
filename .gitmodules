@@ -1,0 +1,3 @@
+[submodule "hand-control-x"]
+	path = hand-control-x
+	url = https://github.com/glokmane/hand-control-x

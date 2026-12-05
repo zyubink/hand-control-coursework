@@ -1,0 +1,78 @@
+% Курсовая работа: «Методы минимизации погрешности при управлении интерфейсом ПК с помощью рук»
+% Оформление: класс timcw (шаблон kalitvin/tim_coursework_template), XeLaTeX
+% Компиляция: tectonic main.tex
+\documentclass{timcw}
+
+% --- Титульный лист ---
+\cwtopic{Методы минимизации погрешности при управлении интерфейсом ПК с помощью рук}
+\cwcourse{3}
+\cwgroup{ДЭ 21-24}
+\cwstudent{Зюбин Кирилл Александрович}
+\cwsupervisor{доцент Калитвин Владимир Анатольевич}
+\cwcityyear{Москва 2026}
+\cwdirection{09.03.02 Информационные системы и технологии}
+\cwprofile{Большие данные и машинное обучение}
+
+% --- Математика в стиле Times (согласована с PT Serif) ---
+\usepackage{unicode-math}
+\setmathfont{texgyretermes-math.otf}
+
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,labelsep=endash}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{microtype}
+
+\emergencystretch=3em
+\renewcommand{\_}{\textunderscore\allowbreak}
+\AtBeginDocument{%
+  \hyphenation{кросс-плат-фор-мен-ный кросс-плат-фор-мен-ная кросс-плат-фор-мен-ное кросс-плат-фор-мен-ные}%
+}
+
+\graphicspath{{figures/}}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  xleftmargin=1.5em,
+  aboveskip=1em,
+  belowskip=1em,
+  showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
+  literate={-}{{-}}1 {(}{{(}}1 {)}{{)}}1 {.}{{.}}1 {/}{{/}}1
+           {,}{{,}}1 {:}{{:}}1 {;}{{;}}1 {=}{{=}}1 {<}{{<}}1 {>}{{>}}1
+           {"}{{"}}1 {'}{{'}}1 {[}{{[}}1 {]}{{]}}1 {*}{{*}}1 {+}{{+}}1
+           {_}{{\_}}1,
+}
+
+\captionsetup[figure]{justification=centering}
+
+\begin{document}
+\cwtitle
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+
+\input{chapters/intro}
+\input{chapters/ch1}
+\input{chapters/ch2}
+\input{chapters/ch3}
+\input{chapters/ch4}
+\input{chapters/conclusion}
+\centeredrefname
+\input{chapters/bibliography}
+
+\input{chapters/appendix}
+
+\end{document}
