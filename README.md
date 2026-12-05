@@ -38,7 +38,7 @@ xelatex main.tex && xelatex main.tex
 ## Клонирование вместе с проектом
 
 ```bash
-git clone --recurse-submodules https://github.com/glokmane/hand-control-coursework
+git clone --recurse-submodules https://github.com/zyubink/hand-control-coursework
 ```
 
 Если репозиторий уже склонирован без submodule:
